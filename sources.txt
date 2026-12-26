@@ -1,0 +1,22 @@
+Document sources (one line per document)
+
+D1.txt - Introduction to Database Systems - AI-assisted (Claude, Anthropic); text drafted by AI, reviewed and approved by the group. Original, no external sources.
+D2.txt - Database Security Basics - AI-assisted (Claude, Anthropic); text drafted by AI, reviewed and approved by the group. Original, no external sources.
+D3.txt - How Computer Networks Move Data - AI-assisted (Claude, Anthropic); text drafted by AI, reviewed and approved by the group. Original, no external sources.
+D4.txt - Securing a Campus Network - AI-assisted (Claude, Anthropic); text drafted by AI, reviewed and approved by the group. Original, no external sources.
+D5.txt - Principles of Information Security - AI-assisted (Claude, Anthropic); text drafted by AI, reviewed and approved by the group. Original, no external sources.
+D6.txt - Distributed Data Across a Network - AI-assisted (Claude, Anthropic); text drafted by AI, reviewed and approved by the group. Original, no external sources.
+D7.txt - Secure Database Access over a Network - AI-assisted (Claude, Anthropic); text drafted by AI, reviewed and approved by the group. Original, no external sources.
+D8.txt - Sorting Algorithms - AI-assisted (Claude, Anthropic); text drafted by AI, reviewed and approved by the group. Original, no external sources.
+D9.txt - Operating System Processes - AI-assisted (Claude, Anthropic); text drafted by AI, reviewed and approved by the group. Original, no external sources.
+D10.txt - Introduction to Cryptography - AI-assisted (Claude, Anthropic); text drafted by AI, reviewed and approved by the group. Original, no external sources.
+D11.txt - Cloud Computing Models - AI-assisted (Claude, Anthropic); text drafted by AI, reviewed and approved by the group. Original, no external sources.
+D12.txt - Data Mining Techniques - AI-assisted (Claude, Anthropic); text drafted by AI, reviewed and approved by the group. Original, no external sources.
+D13.txt - Machine Learning Basics - AI-assisted (Claude, Anthropic); text drafted by AI, reviewed and approved by the group. Original, no external sources.
+D14.txt - Firewalls and Intrusion Detection - AI-assisted (Claude, Anthropic); text drafted by AI, reviewed and approved by the group. Original, no external sources.
+D15.txt - Access Control Models - AI-assisted (Claude, Anthropic); text drafted by AI, reviewed and approved by the group. Original, no external sources.
+D16.txt - Software Engineering Lifecycle - AI-assisted (Claude, Anthropic); text drafted by AI, reviewed and approved by the group. Original, no external sources.
+D17.txt - Wireless Communication Basics - AI-assisted (Claude, Anthropic); text drafted by AI, reviewed and approved by the group. Original, no external sources.
+D18.txt - Sets and Logic in Discrete Mathematics - AI-assisted (Claude, Anthropic); text drafted by AI, reviewed and approved by the group. Original, no external sources.
+D19.txt - Big Data Storage - AI-assisted (Claude, Anthropic); text drafted by AI, reviewed and approved by the group. Original, no external sources.
+D20.txt - Web Application Security - AI-assisted (Claude, Anthropic); text drafted by AI, reviewed and approved by the group. Original, no external sources.
