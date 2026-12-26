@@ -1,0 +1,3 @@
+Sets and Logic in Discrete Mathematics
+
+Discrete mathematics studies countable structures such as sets, graphs, and logical statements. A set is a collection of distinct elements, and the operations of union, intersection, and complement combine sets in precise ways. De Morgan's laws connect these operations and mirror the rules of Boolean logic used in circuit design and programming.

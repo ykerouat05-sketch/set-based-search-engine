@@ -1,0 +1,3 @@
+How Computer Networks Move Data
+
+A network connects computers so they can share information. Data is split into small packets that travel through switches and routers before being reassembled at the destination. Protocols such as TCP and IP define how packets are addressed, ordered, and resent when they are lost. This layered design lets millions of different devices communicate reliably across the world.

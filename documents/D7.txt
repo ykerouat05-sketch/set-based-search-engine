@@ -1,0 +1,3 @@
+Secure Database Access over a Network
+
+When an application reaches a remote database across a public network, every message can be intercepted. Encrypted connections, certificates, and token-based login provide the security needed to prevent eavesdropping. Firewalls limit which machines may connect, and monitoring tools alert administrators to repeated failed attempts. Combining these controls gives defense in depth for sensitive records.

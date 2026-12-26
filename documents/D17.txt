@@ -1,0 +1,3 @@
+Wireless Communication Basics
+
+Wireless devices exchange information using radio waves instead of cables. Wi-Fi connects laptops and phones to a local network through access points, while cellular systems cover wide areas using towers. Signal strength falls with distance and obstacles, and many devices must share limited frequencies, so standards define how they take turns.

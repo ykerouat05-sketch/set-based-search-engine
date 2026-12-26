@@ -1,0 +1,3 @@
+Cloud Computing Models
+
+Cloud computing rents processing power and storage over the internet instead of requiring organizations to own hardware. Infrastructure services provide virtual machines, platform services host application code, and software services deliver complete programs through a browser. Customers pay for what they use, but they depend on the provider's network and must plan for outages and data location rules.

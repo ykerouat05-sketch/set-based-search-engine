@@ -1,0 +1,3 @@
+Introduction to Database Systems
+
+A database stores organized information so that programs can retrieve it quickly. Relational systems arrange data into tables with rows and columns, and queries written in SQL select the records a user needs. Good design reduces repeated data and keeps facts consistent. Indexes speed up lookups, while transactions make sure that a group of changes either completes fully or not at all.

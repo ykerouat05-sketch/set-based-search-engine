@@ -1,0 +1,3 @@
+Introduction to Cryptography
+
+Cryptography transforms readable messages into unreadable ciphertext using mathematical keys. Symmetric methods use one shared key, while public-key methods use a matched pair. Hash functions produce short fingerprints that reveal any change to the original data. These tools support modern security by enabling private communication, digital signatures, and trustworthy software updates.

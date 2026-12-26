@@ -1,0 +1,3 @@
+Securing a Campus Network
+
+A university network must serve students, faculty, and guests while keeping private systems safe. Administrators separate traffic into zones, monitor connections for suspicious behavior, and apply security patches quickly. Wireless access requires authentication, and visitors receive limited accounts. Training users to recognize phishing messages is just as important as installing technical protections.

@@ -1,0 +1,3 @@
+Machine Learning Basics
+
+Machine learning builds models that improve from examples rather than fixed instructions. In supervised learning, a model sees inputs with known answers and adjusts its parameters to reduce error. Unsupervised methods look for structure without labels. A model must be tested on new examples to confirm that it generalizes instead of simply memorizing its training set.

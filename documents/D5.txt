@@ -1,0 +1,3 @@
+Principles of Information Security
+
+Information security aims to protect confidentiality, integrity, and availability. Confidentiality keeps secrets from unauthorized readers, integrity prevents undetected tampering, and availability keeps services running when people need them. Risk assessment helps teams decide which threats deserve the most attention, and layered defenses ensure that one failure does not lead to a complete breach.

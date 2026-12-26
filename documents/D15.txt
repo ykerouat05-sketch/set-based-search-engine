@@ -1,0 +1,3 @@
+Access Control Models
+
+Access control decides which users may perform which actions on which resources. Discretionary models let owners grant permissions, while role-based models attach permissions to job functions. In a hospital database, for example, nurses may view charts but only physicians may change prescriptions. Clear policies and regular reviews support security and make audits easier.

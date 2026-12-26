@@ -1,0 +1,18 @@
+ID | Category | Input | Expected | Actual | Result
+T1 | keyword search | Database | {D1, D2, D6, D7, D12, D15, D19} | {D1, D2, D6, D7, D12, D15, D19} | PASS
+T2 | union (OR) | Database OR Security | {D1, D2, D4, D5, D6, D7, D10, D12, D14, D15, D19, D20} | {D1, D2, D4, D5, D6, D7, D10, D12, D14, D15, D19, D20} | PASS
+T3 | intersection (AND) | Database AND Security | {D2, D7, D15} | {D2, D7, D15} | PASS
+T4 | complement (NOT) | NOT Database | {D3, D4, D5, D8, D9, D10, D11, D13, D14, D16, D17, D18, D20} | {D3, D4, D5, D8, D9, D10, D11, D13, D14, D16, D17, D18, D20} | PASS
+T5 | AND with NOT | Database AND NOT Security | {D1, D6, D12, D19} | {D1, D6, D12, D19} | PASS
+T6 | parentheses, 3 keywords | (Database AND Security) OR Network | {D2, D3, D4, D6, D7, D11, D14, D15, D17} | {D2, D3, D4, D6, D7, D11, D14, D15, D17} | PASS
+T7 | precedence, 3 keywords | Database OR Security AND Network | {D1, D2, D4, D6, D7, D12, D14, D15, D19} | {D1, D2, D4, D6, D7, D12, D14, D15, D19} | PASS
+T8 | precedence contrast | (Database OR Security) AND Network | {D4, D6, D7, D14} | {D4, D6, D7, D14} | PASS
+T9 | NOT NOT | NOT NOT Database | {D1, D2, D6, D7, D12, D15, D19} | {D1, D2, D6, D7, D12, D15, D19} | PASS
+T10 | NOT with parentheses | NOT (Database OR Security) | {D3, D8, D9, D11, D13, D16, D17, D18} | {D3, D8, D9, D11, D13, D16, D17, D18} | PASS
+T11 | unmatched parenthesis | (Database AND Security | ERROR | ERROR | PASS
+T12 | missing operand | Database AND | ERROR | ERROR | PASS
+T13 | adjacent operators | Database AND OR Security | ERROR | ERROR | PASS
+T14 | unknown keyword | Database OR blockchain | {D1, D2, D6, D7, D12, D15, D19} | {D1, D2, D6, D7, D12, D15, D19} | PASS
+T15 | similarity | Jaccard(D2, D15) | 0.09782608695652174 | 0.09782608695652174 | PASS
+T16 | identity (De Morgan) | (database OR security)^c = ... | {D3, D8, D9, D11, D13, D16, D17, D18} | {D3, D8, D9, D11, D13, D16, D17, D18} | PASS
+Summary: 16 PASS, 0 FAIL, 0 expected values still to fill in

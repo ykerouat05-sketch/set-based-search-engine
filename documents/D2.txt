@@ -1,0 +1,3 @@
+Database Security Basics
+
+Protecting a database means controlling who can read or change stored records. Administrators assign roles, require strong passwords, and encrypt sensitive columns. Security teams also log every query so unusual activity can be reviewed later. A single weak account can expose thousands of records, so regular audits and least-privilege access are essential habits for any organization that handles personal data.

@@ -1,0 +1,3 @@
+Firewalls and Intrusion Detection
+
+A firewall filters traffic between trusted and untrusted parts of a network using rules about addresses, ports, and protocols. An intrusion detection system watches the traffic that is allowed through and raises alerts when it matches known attack signatures or behaves abnormally. Together they form one layer of a broader security strategy, but neither replaces careful configuration and regular updates.

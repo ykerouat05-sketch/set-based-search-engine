@@ -1,0 +1,3 @@
+Data Mining Techniques
+
+Data mining searches large collections of records for useful patterns. Many projects begin by extracting records from a database. Clustering groups similar items, classification predicts labels for new examples, and association rules reveal items that frequently occur together. Analysts clean the data first because missing values and errors can mislead every later step.

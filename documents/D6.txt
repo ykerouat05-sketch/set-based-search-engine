@@ -1,0 +1,3 @@
+Distributed Data Across a Network
+
+Large applications often spread a database across several machines connected by a network. Replication keeps copies of the same records on different servers so that a failure does not cause data loss. The tradeoff is consistency: when a network link breaks, designers must choose between serving older answers and refusing requests until the copies agree.

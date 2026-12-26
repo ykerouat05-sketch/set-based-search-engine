@@ -1,0 +1,3 @@
+Software Engineering Lifecycle
+
+Software engineering organizes the work of building reliable programs. Teams gather requirements, design components, write code, test it, and maintain it after release. Agile methods deliver small increments and gather feedback often, while plan-driven methods document each phase in advance. Version control and code review help many developers cooperate without overwriting each other's changes.
